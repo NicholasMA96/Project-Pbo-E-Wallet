@@ -20,6 +20,7 @@ Setiap folder `Pertemuan-N` berisi project **lengkap** pada tahap tersebut dan b
 | Pertemuan-8 | Inheritance | `Pembayaran` dengan child `PembayaranLunas` dan `PembayaranCicilan` |
 | Pertemuan-9 | Inheritance (lanjutan) | Sama dengan Pertemuan-8 |
 | Pertemuan-10 | Polymorphism | Array `Pembayaran[]` untuk riwayat, fungsi dipisah ke `LayananEWallet` |
+| Pertemuan-11 | Exception handling | `try-catch-finally`, `throw`/`throws`, custom exception (nested class) `SaldoTidakCukupException` dan `NominalTidakValidException` |
 
 ## Cara menjalankan
 
